@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.minha-header{
+   margin-left: 40px;
+   margin-top: 30px;
+}
+
+.meus-links{
+    margin-left: 20px;
+    display: inline-block;
+    color: #989D9C;
+    font-size: 18px;
+    
+}
+
+.botao-1{
+    width: 130px;
+    height: 41px;
+    margin-left: 20px;
+    font-size: 24px;
+    background-color:#665AE1;
+    color: #ffffff;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+}
+
+.minha-imagem{
+    width: 568px;
+    height: 500px;
+    margin-left: 50px;
+    margin-top: 120px;
+
+}
+
+.meu-section{
+    display:inline-block;
+    margin-left: 65px;
+    vertical-align: top;
+    margin-top: 100px;
+
+}
+
+p{
+    color: #848484;
+    font-size: 24px;
+    width: 515px;
+    height: 87px;
+    padding-top: 40px;
+}
+
+h1{
+    width: 513px;
+    height: 122px;
+    font-size: 100px;
+    color: #515151;
+}
+h2{
+    width:448px ;
+    height:71px ;
+    font-size: 55px;
+    color: #515151;
+    font-weight: 260;
+}
+.botao-2{
+    width: 239px;
+    height: 64px;
+    background-color: #ADFF00;
+    margin-top: 105px;
+    font-size: 28px;
+    font-weight: 500;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 730px) {
+
+
+    .minha-header{
+
+       display: none;
+    }
+    .minha-imagem{
+        width: 354px;
+        height: 317px;
+        display: block;
+        margin: auto;
+        margin-top: 150px;
+       
+    }
+    
+    .meu-section{
+        display: block;
+        margin-left: 20px;
+        margin-top: 20px;
+    }
+    
+    h1{
+        font-size: 50px;
+        width: 263px;
+        height: 52px;
+        display: block;
+        margin: auto;
+    }
+    
+    h2{
+        font-size: 28px;
+        width: 232px;
+        height: 37px;
+        display: block;
+        margin: auto;
+        margin-top: 10px;
+        
+
+    }
+    
+    p{
+       display: none;
+    }
+    
+    .botao-2{
+        width: 239px;
+        height: 64px;
+        font-size: 28px;
+        display: block;
+        margin: auto;
+        margin-top: 50px;
+        
+    }
+    
+}
